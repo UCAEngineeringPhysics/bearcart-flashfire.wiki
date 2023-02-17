@@ -42,7 +42,7 @@ mamba activate <env_name>  ## activate env
 ```shell
 mamba install pytorch torchvision torchaudio pytorch-cuda=11.6 -c pytorch -c nvidia
 ```
-You can install other dependent packages according to your needs either by Pip or Conda.
+You can install other dependent packages (e.g. matplotlib, pandas, etc.) according to your needs either by Pip or Conda.
 > This will install the latest version of pytorch. So far, we installed PyTorch 1.13.1.
 
 ## 3. Setup Conda Environment on RPi
