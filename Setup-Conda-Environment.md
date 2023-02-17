@@ -30,7 +30,7 @@ if [ -f "$HOME/mambaforge/etc/profile.d/mamba.sh" ]; then
 fi
 # <<< conda initialize <<<
 ```
-**Note: you can interchangeably use `mamba` and `conda`. For example, to create a Conda environment, use `mamba create -n <env_name>` may speed things up.**
+**Note: you can use `mamba` or `conda` interchangeably, but `mamba` may speed things up. For example, to create a Conda environment, both `conda create -n <env_name>` and `mamba create -n <env_name>` would work.**
 
 ## 2. Setup Conda Environment on Host Machine
 ### 2.1. Create a Conda Environment
@@ -42,6 +42,7 @@ mamba activate <env_name>  ## activate env
 ```shell
 mamba install pytorch torchvision torchaudio pytorch-cuda=11.6 -c pytorch -c nvidia
 ```
+You can install other dependent packages according to your needs either by Pip or Conda.
 > This will install the latest version of pytorch. So far, we installed PyTorch 1.13.1.
 
 ## 3. Setup Conda Environment on RPi
