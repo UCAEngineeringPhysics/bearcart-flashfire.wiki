@@ -7,4 +7,4 @@ This can lead to the data collection script hanging on the init window line, or 
 To fix this issue, a line can be added to the start of the script initializing a dummy display driver environment variable.
 
 This line does the trick:
-'{ os.environ['SDL_VIDEODRIVER'] = 'dummy' }'
+'os.environ['SDL_VIDEODRIVER'] = 'dummy''
