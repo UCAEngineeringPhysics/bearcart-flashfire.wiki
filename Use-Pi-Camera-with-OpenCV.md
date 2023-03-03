@@ -1,4 +1,4 @@
-## ONLY WORKS ON RASPBERRY PI OS
+**ONLY WORKS ON RASPBERRY PI OS**
 
 A few configurations need to be done before interacting with Pi Camera using opencv-python solely.
 Edit file `/boot/config.txt`, make sure following lines are correctly set
