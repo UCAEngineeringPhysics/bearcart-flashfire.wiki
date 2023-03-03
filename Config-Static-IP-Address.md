@@ -1,6 +1,6 @@
 # dhcpcd
 
-# nmcli
+# nmcli (recommend for RPiOS)
 1. To connect to a (wifi) network:
 ```bash
 sudo nmcli dev wifi connect <network-ssid> password "<network-password>"
@@ -13,4 +13,4 @@ sudo nmcli con mod <network-ssid> ipv4.dns “8.8.8.8”
 sudo nmcli con mod <network-ssid> ipv4.method manual
 ```
 
-## networkd (Ubuntu)
+## networkd (recommend for Ubuntu)
