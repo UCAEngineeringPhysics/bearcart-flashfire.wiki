@@ -13,4 +13,4 @@ sudo nmcli con mod <network-ssid> ipv4.dns “8.8.8.8”
 sudo nmcli con mod <network-ssid> ipv4.method manual
 ```
 
-## networkd (recommend for Ubuntu)
+# networkd (recommend for Ubuntu)
