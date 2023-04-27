@@ -1,5 +1,5 @@
 # Pre-installation
-1. Flash SD [(steps)](https://github.com/willward201. /WHAM/wiki/Flash-SD-Card-with-Raspberry-Pi-OS#flash-image) 
+1. Flash SD ([steps](https://github.com/willward20/WHAM/wiki/Flash-SD-Card-with-Raspberry-Pi-OS))
 1. [Config static IP address](https://github.com/willward20/WHAM/wiki/Config-Static-IP-Address) 
 1. Fork the WHAM repository to your GitHub 
 1. SSH into the Pi from the laptop 
