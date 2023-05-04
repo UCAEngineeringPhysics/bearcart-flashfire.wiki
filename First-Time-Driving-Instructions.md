@@ -1,13 +1,11 @@
 # Pre-installation
-1. Flash SD ([steps](https://github.com/willward20/WHAM/wiki/Flash-SD-Card-with-Raspberry-Pi-OS))
+1. Flash an SD card with an operating system([steps](https://github.com/willward20/WHAM/wiki/Flash-SD-Card-with-Raspberry-Pi-OS))
+1. Configure the operating system for the usage of on-board resources. 
 1. [Config static IP address](https://github.com/willward20/WHAM/wiki/Config-Static-IP-Address) 
-1. Fork the WHAM repository to your GitHub 
-1. SSH into the Pi from the laptop 
-1. Clone the forked repository 
-1. cd into the repository 
-1. Install the requirement by running `pip install -r requirement.txt `
-1. Install Miniforge on the raspberry pi. Follow the steps under [section 1](https://github.com/willward20/WHAM/wiki/Setup-Conda-Environment#1-install-miniforge). 
-1. Create and install the virtual environment for running the autopilot by using the cmd: `conda env create -n myenv --file environment.yml` 
+1. Clone the WHAM repository to both the Raspbery Pi and the host machine (desktop or laptop).
+1. Install the dependent software (by running `pip install -r requirement.txt`)
+1. [Config Python virtual environment](https://github.com/willward20/WHAM/wiki/Setup-Conda-Environment#1-install-miniforge). 
+1. Create an virtual environment (for running the autopilot by using the cmd: `conda env create -n myenv --file environment.yml`) 
 
 # Collecting data (On Raspberry Pi)
 ## Connect controller 
