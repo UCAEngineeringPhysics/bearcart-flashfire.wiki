@@ -9,7 +9,7 @@
 1. Install Miniforge on the raspberry pi. Follow the steps under [section 1](https://github.com/willward20/WHAM/wiki/Setup-Conda-Environment#1-install-miniforge). 
 1. Create and install the virtual environment for running the autopilot by using the cmd: `conda env create -n myenv --file environment.yml` 
 
-# Collecting data 
+# Collecting data (On Raspberry Pi)
 ## Connect controller 
 1. Turn on the controller and put in pairing mode ( Hold down PS button and Share button on controller until short bursts light up on controller)
 1. run the following cmd on the pi: `bluetoothctl `
@@ -27,7 +27,7 @@
 ## Transfer Data from the rpi to a computer 
 `rsync -rv USERNAME@IP_ADDRESS:~/REPOSITORY_NAME/train_and_deploy/data/DATA_FOLDER_NAME PATH_ON_THE_COMPUTER`
 
-# Train 
+# Train (On host machine)
 1. Open the train.py script 
 1. Change the Folder name on line 113 in the script 
 1. Run the script 
@@ -35,7 +35,7 @@
 ## Transfer Model to RPi 
 `rsync -rv /REPOSITORY_PATH/train_and_deploy/TRAINED_DATA_NAME.pth USERNAME@IP_ADDRESS:~/REPOSITORY_NAME/train_and_deploy/models/`
 
-# Run autopilot 
+# Run autopilot (On Raspberry Pi)
 1. Change the name of the model in the autopilot file
 1. Activate the virtual environment by running: `mamba activate my env`
 1. Run the autopilot `python train_and_deploy/autopilot.py`.
