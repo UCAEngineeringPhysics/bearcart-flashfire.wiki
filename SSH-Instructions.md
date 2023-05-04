@@ -8,4 +8,4 @@ Remotely access the Raspberry Pi from a laptop:
 
 # 3. More Configurations 
 - Generate a key 
-- Safely log in without password
+- SSH configuration file
