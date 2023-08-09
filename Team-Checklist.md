@@ -1,0 +1,10 @@
+- [x] Set up the raspberri pi and software installation
+- [x] Set up Github page
+- [x] Order part list
+- [x] Mechanical Design
+- [x] Document the competition Requirements
+- [x] Donkey Car software training and model
+- [x] Build neural networks for the wham car
+- [x] Compare Performance of Donkey to WHAM! car
+- [X] Build Video Stabilizer
+- [X] Determine and build program for controller type (keyboard or ps4)
